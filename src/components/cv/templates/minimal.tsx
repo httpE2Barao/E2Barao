@@ -1,4 +1,5 @@
 import { Document, Page, Text, View, StyleSheet, Link } from "@react-pdf/renderer";
+import { ProjectTitle } from "./project-title";
 
 const styles = StyleSheet.create({
   page: { padding: 40, fontFamily: "Helvetica", fontSize: 10, color: "#000", minHeight: "100%", forcePageBreak: "no" },
@@ -38,7 +39,7 @@ interface CVData {
   experience: Array<{ role: string; company: string; period: string; description: string }>;
   education: Array<{ degree: string; school: string; period: string; description: string; type?: string }>;
   skills: string[];
-  projects: Array<{ name: string; description: string; tags?: string[] }>;
+  projects: Array<{ name: string; description: string; tags?: string[]; url?: string }>;
   languages: string[];
   additionalInfo: string;
   additionalData: {
@@ -134,7 +135,7 @@ export function MinimalCV({ data }: { data: CVData }) {
               <Text style={styles.sectionTitle}>Projetos</Text>
               {data.projects.slice(0, 1).map((project, i) => (
                 <View key={i} wrap={false} style={{ marginBottom: 12 }}>
-                  <Text style={{ fontSize: 10, fontWeight: "bold" }}>{project.name}</Text>
+                  <ProjectTitle name={project.name} url={project.url} lang={data.language} titleStyle={{ fontSize: 10, fontWeight: "bold" }} />
                   <Text style={{ fontSize: 9, color: "#333" }}>{project.description}</Text>
                   {project.tags && project.tags.length > 0 && (
                     <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 3, marginTop: 3 }}>
@@ -148,7 +149,7 @@ export function MinimalCV({ data }: { data: CVData }) {
             </View>
             {data.projects.slice(1).map((project, i) => (
               <View key={i} wrap={false} style={{ marginBottom: 12 }}>
-                <Text style={{ fontSize: 10, fontWeight: "bold" }}>{project.name}</Text>
+                <ProjectTitle name={project.name} url={project.url} lang={data.language} titleStyle={{ fontSize: 10, fontWeight: "bold" }} />
                 <Text style={{ fontSize: 9, color: "#333" }}>{project.description}</Text>
                 {project.tags && project.tags.length > 0 && (
                   <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 3, marginTop: 3 }}>

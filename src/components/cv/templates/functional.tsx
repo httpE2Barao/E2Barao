@@ -1,4 +1,5 @@
 import { Document, Page, Text, View, StyleSheet, Link } from "@react-pdf/renderer";
+import { ProjectTitle } from "./project-title";
 import { categorizeSkills } from "@/lib/skill-categories";
 
 const styles = StyleSheet.create({
@@ -43,7 +44,7 @@ interface CVData {
   education: Array<{ degree: string; school: string; period: string; description: string; type?: string }>;
   skills: string[];
   skillOrders?: number[];
-  projects: Array<{ name: string; description: string; tags?: string[] }>;
+  projects: Array<{ name: string; description: string; tags?: string[]; url?: string }>;
   languages: string[];
   additionalInfo: string;
   additionalData: {
@@ -112,7 +113,7 @@ export function FunctionalCV({ data }: { data: CVData }) {
               <Text style={styles.sectionTitle}>{t.projects}</Text>
               {data.projects.slice(0, 1).map((project, i) => (
                 <View key={i} style={styles.entry}>
-                  <Text style={styles.entryRole}>{project.name}</Text>
+                  <ProjectTitle name={project.name} url={project.url} lang={data.language} titleStyle={styles.entryRole} />
                   <Text style={{ fontSize: 9, color: "#475569", lineHeight: 1.5 }}>{project.description}</Text>
                   {project.tags && project.tags.length > 0 && (
                     <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 3, marginTop: 3 }}>
@@ -126,7 +127,7 @@ export function FunctionalCV({ data }: { data: CVData }) {
             </View>
             {data.projects.slice(1).map((project, i) => (
               <View key={i} style={styles.entry}>
-                <Text style={styles.entryRole}>{project.name}</Text>
+                <ProjectTitle name={project.name} url={project.url} lang={data.language} titleStyle={styles.entryRole} />
                 <Text style={{ fontSize: 9, color: "#475569", lineHeight: 1.5 }}>{project.description}</Text>
                 {project.tags && project.tags.length > 0 && (
                   <View style={{ flexDirection: "row", flexWrap: "wrap", gap: 3, marginTop: 3 }}>

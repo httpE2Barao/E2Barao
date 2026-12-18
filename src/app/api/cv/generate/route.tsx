@@ -130,6 +130,7 @@ function buildLocalizedData(config: any, lang: string, experience: any[], educat
       name: getLocalizedValue(localizeField(p.name_pt || p.name, p.name_en || p.name, p.name_es || p.name_en || p.name), lang),
       description: getLocalizedValue(localizeField(p.abt_pt || p.abt, p.abt_en || p.abt, p.abt_es || p.abt_en || p.abt), lang),
       tags: Array.isArray(p.tags) ? p.tags : [],
+      url: p.site_url || p.repo_url || undefined,
     })),
     languages: (config.languages || []).map((l: any) => getLocalizedValue(l, lang)),
     additionalInfo: getLocalizedValue(config.additionalInfo, lang),
