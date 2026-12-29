@@ -2,6 +2,27 @@
 
 **Data:** 2026-12-23 · **Escopo:** todo o repositório `projetos/E2Barao` (Next.js 16, React 19, Tailwind 3, Framer Motion, Spline/three.js) · **Método:** leitura integral do código por quatro auditores em paralelo + conferência dos achados mais graves pelo orquestrador + referências oficiais (ver `02`). **Não houve execução no navegador**; itens "a verificar" estão listados em `08`.
 
+
+> ## Atualização de 2026-12-29 — rodada de medição, verificação e produto
+>
+> A primeira versão veio só de leitura de código. Esta rodada **executou o site em produção** (Lighthouse, trace, axe, Playwright, teclado, movimento, WebGL desligado, admin em modo somente leitura), **reabriu os 111 achados Crítico/Alto** com um modelo mais forte, rodou **CV e i18n de verdade**, auditou **segurança**, analisou **produto/conteúdo** e fez **benchmark**. Nenhuma correção foi aplicada.
+>
+> | Resultado | Valor |
+> |---|---|
+> | Achados Crítico/Alto verificados no código | **95 confirmados**, 3 com linha diferente, 11 parciais, **2 falsos positivos** (CV-002, PAG-024) |
+> | Achados novos | **+83**: MED 24 · VER 5 · I18N 9 · CVX 7 · PRD 10 · SEC 28 (sobrepõem-se em parte aos 310) |
+> | Lighthouse mobile da home | Acessibilidade **87** · Boas práticas **96** · SEO **100** |
+> | LCP (mobile, Fast 4G, CPU 4×) | **2,46 s** (limite), dos quais **2,02 s** esperando a logo ser descoberta, efeito direto do `return null` |
+> | Home sem WebGL | **cai na tela de erro do Next.js** (novo Crítico, MED-001) |
+> | `prefers-reduced-motion: reduce` | **sem efeito**: 5 animações infinitas seguem rodando |
+> | Peso do carregamento | de **~86 MB a ~250 MB** de vídeo; **16 recursos 404** (8 vídeos, 8 ícones) |
+> | Admin (produção, leitura) | 16 telas ok; CV builder com **36/67 campos sem rótulo**; **abrir o CV builder dispara `POST /api/admin/cv/save`** |
+> | Segurança | 28 itens (2 críticos, 6 altos); `npm audit`: 18 vulnerabilidades; resumo em `16` |
+>
+> **Correções ao que dizia a primeira versão:** (1) as visualizações 3D (`constellation`, `solar`, `circuit`, `timeline`) só existem na rota de teste `/tecs-test`, sem link; a rota real `/tecs` é uma grade de cards. Por isso a causa-raiz 11 e os achados PAG-003/004/026…035 **caem de Crítico/Alto para Médio** (voltam ao nível original se a rota for promovida); (2) LEG-001 passa de Crítico para **Alto** (o "mudo" é desfeito no primeiro gesto) e LEG-004/LEG-023 para Médio (código morto na maior parte); (3) a nota de SEO é 100, então "SEO" deixa de ser causa-raiz e fica como melhoria (título único, OG, sitemap, robots); (4) o hero **3D não é o LCP**, a logo é; (5) PAG-089 passa a Médio.
+>
+> Novos documentos: `10` medições · `11` produto e conteúdo · `12` benchmark · `13` CV e i18n executados · `14` verificação · `15` achados novos · `16` segurança (resumo).
+
 ## 1. Veredito
 
 O site tem identidade forte, boa base de i18n (5 idiomas), CV em PDF por template e um painel admin completo. Mas **hoje ele é difícil ou impossível de usar por teclado e leitor de tela, não respeita preferências de movimento, entrega HTML vazio no primeiro carregamento, toca voz sem consentimento e tem um painel administrativo cuja API não exige login.**
@@ -64,4 +85,11 @@ Ver `09-pontos-fortes.md`. Em resumo: i18n em 5 idiomas, `lang`/tema persistidos
 | `07-diretrizes-design-system.md` | tokens, contraste corrigido, padrões de componente |
 | `08-checklist-validacao.md` | testes em navegador e ferramentas para confirmar e para regressão |
 | `09-pontos-fortes.md` | o que já está bom |
+| `10-medicoes-reais.md` | Lighthouse, trace, axe, teclado, movimento, WebGL, admin em produção |
+| `11-produto-e-conteudo.md` | jornada, proposta de valor, hierarquia, copy |
+| `12-benchmark-referencias.md` | portfólios de referência e fontes oficiais |
+| `13-cv-i18n-executados.md` | PDFs e paridade de idiomas, com evidência |
+| `14-verificacao-dos-achados.md` | status de cada Crítico/Alto contra o código |
+| `15-achados-novos.md` | MED, VER, I18N, CVX, PRD com correção proposta |
+| `16-seguranca-resumo.md` | resumo de segurança (detalhe local) |
 | `_raw/` | relatórios brutos dos auditores |

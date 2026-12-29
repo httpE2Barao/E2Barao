@@ -73,3 +73,18 @@ A leitura das páginas W3C/NN/web.dev foi feita por um agente de busca; os texto
 | **Alto** | barreira real e frequente; falha de WCAG nível A/AA em fluxo principal; feedback ausente em ação importante |
 | **Médio** | atrito ou inconsistência com contorno; falha AA em fluxo secundário |
 | **Baixo** | polimento, consistência, código morto, achados em componentes que nenhuma rota monta |
+
+## 6. Rodada 2 (2026-12-29): o que foi acrescentado
+
+| Fase | Como | Documento |
+|---|---|---|
+| A · Medição real | Chrome DevTools (Lighthouse e trace), Playwright + axe-core, `curl`; 6 rotas × 5 larguras; teclado; reduced motion; WebGL desligado; admin em **somente leitura** (script bloqueia tudo que não é GET e as rotas `migrate*`/`seed`) | `10` |
+| B · Verificação | agente Sonnet (motivo: leitura precisa do código; a 1ª passada usou Haiku) reabriu os 111 Crítico/Alto | `14` |
+| C · Produto e conteúdo | extração real de títulos, links e botões; capturas desktop/mobile; teste dos 5 segundos | `11` |
+| D · Benchmark | pesquisa web (portfólios de referência e fontes oficiais) | `12` |
+| F · Segurança | agente Sonnet (revisão de segurança crítica) + `npm audit` + varredura do histórico git; detalhes em arquivo local | `16` |
+| G · CV e i18n | scripts executados: paridade de chaves, ternários por idioma, extração dos PDFs gerados | `13` |
+
+Acesso ao admin: as credenciais foram lidas **por script**, de um backup local do dono, sem imprimir os valores e sem enviá-los a nenhum serviço. Evidências com dados do admin (capturas, relatórios) ficam fora do git.
+
+**Limites que permanecem:** INP e CWV de campo; leitor de tela real; dispositivos físicos; testes de escrita (deliberadamente não executados em produção); SEC-002 e SEC-005 não foram reproduzidos.

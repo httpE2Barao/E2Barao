@@ -92,3 +92,46 @@ Corrigem as causas-raiz 3 a 10 do `01`.
 | 1 | 12 | 3 dias |
 | 2 | 10 | 8–10 dias |
 | 3 | 5 | contínuo |
+
+---
+
+## Atualização de 2026-12-29 — ajustes ao plano após medição e verificação
+
+Nada abaixo foi executado; é o plano revisado.
+
+**Onda 0 (acrescentar):**
+
+| # | Ação | Achados | Esf. |
+|---|---|---|---|
+| 0.7 | Retirar do repositório e do site os PDFs com dados pessoais sensíveis (certidão e CV legado) e **tratar o dado como já exposto** | SEC-007, LEG-039 | P |
+| 0.8 | `.gitignore` para `.env*` (hoje só ignora `.env*.local`); limpar os objetos git locais que contêm `.env`; **rotacionar** as chaves e senhas por precaução | SEC-008 | M |
+| 0.9 | Atualizar o Next.js para a versão corrigida; `npm audit fix` | SEC-006, SEC-019 | P |
+| 0.10 | Lista de colunas permitidas nas atualizações de skills/experiência (SQL dinâmico) | SEC-002 | M |
+| 0.11 | `/api/translate`, `/api/tts`, `/api/cv/generate`, `/api/contact`, `/api/chat`: credencial ou limite de taxa e de tamanho | VER-002, VER-005, SEC-011…015 | M |
+
+**Onda 1 (acrescentar, quick wins medidos):**
+
+| # | Ação | Achados | Esf. |
+|---|---|---|---|
+| 1.13 | **Error Boundary + fallback estático do hero** e detecção de WebGL (hoje a home cai em tela de erro) | MED-001 | M |
+| 1.14 | Corrigir os **404** (8 vídeos de projeto, 8 ícones) e adicionar teste de CI para caminhos de mídia | MED-005 | P |
+| 1.15 | `aria-label` no seletor de idioma MUI e no botão de enviar do chat; envolver `<li>` em `<ul>` | MED-008…010 | P |
+| 1.16 | `title`/`description`/`og:*` por rota e idioma; `sitemap.ts`, `robots.ts`; remover ou implementar `/cv`; `noindex` em rotas de teste/legadas | MED-006, MED-007, PAG-035 | M |
+| 1.17 | `I18N-001`: trocar `'pt-BR'` por `'pt'` em `projects-spiral.tsx` (a seção de projetos aparece em inglês para quem usa português) | I18N-001 | P |
+| 1.18 | Contraste do balão do chat (≈ 1,1:1) | VER-001, MED-021 | P |
+| 1.19 | CV builder: **nada de `POST` ao abrir a página**; salvar só por clique | MED-014, ADM-007 | M |
+| 1.20 | Cabeçalhos de segurança no `next.config.mjs` | MED-020, SEC-010 | P |
+
+**Onda 2 (acrescentar):**
+
+| # | Ação | Achados | Esf. |
+|---|---|---|---|
+| 2.11 | **Peso de mídia:** `preload="none"` + `poster`; só o card ativo carrega; re-exportar vídeos ≤ 3 MB; hospedar fora do git | MED-004, LEG-031 | M |
+| 2.12 | **Home como cartão de visita:** linha de valor, 3 provas, CTAs "Ver projetos" e "WhatsApp/CV"; chat com perguntas sugeridas | PRD-001, PRD-002, PRD-007 | M |
+| 2.13 | **Curadoria de projetos** (6–8 com problema/solução/resultado); resto no GitHub | PRD-003 | M |
+| 2.14 | **CV:** `title/author/language` no `<Document>`; sem `letterSpacing` em títulos em caixa alta; PDF estático por idioma; decidir fr/zh | CVX-001…003, I18N-006, PRD-008 | M |
+| 2.15 | Aviso de privacidade ao lado do chat, do formulário e da voz | SEC-018 | M |
+
+**Rebaixamentos de severidade (por verificação de código):** as visualizações 3D (`/tecs-test`) viram Médio até a rota ser promovida; LEG-001 → Alto; LEG-004, LEG-023, PAG-089 → Médio. **Falsos positivos a ignorar:** CV-002, PAG-024.
+
+**Critério de aceite adicional (reexecutar `10`):** Lighthouse mobile ≥ 95 em Acessibilidade; axe sem `serious/critical`; 0 erros 404 no console; LCP ≤ 1,5 s no mesmo perfil de teste; com WebGL desativado a home mostra o *fallback*; com `reduce` nenhuma animação infinita ativa.

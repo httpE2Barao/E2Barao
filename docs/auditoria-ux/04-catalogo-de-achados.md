@@ -5,318 +5,318 @@
 
 ## Índice rápido
 
-| ID | Sev. | Categoria | Esforço |
-|---|---|---|---|
-| ADM-001 | Crítico | Segurança / controle de acesso | M |
-| ADM-002 | Crítico | Prevenção de erros (N5) / operação | P |
-| HOME-001 | Crítico | Acessibilidade / teclado | M |
-| LEG-001 | Crítico | Áudio / consentimento | P |
-| LEG-002 | Crítico | Segurança (entrada) | M |
-| PAG-001 | Crítico | Formulário / feedback | P |
-| PAG-002 | Crítico | Formulário / a11y | P |
-| PAG-003 | Crítico | Alternativa textual (3D) | M |
-| PAG-004 | Crítico | Teclado (3D e hover) | G |
-| ADM-003 | Alto | Estado / bug funcional (N1) | P |
-| ADM-004 | Alto | Consistência de dados (N1, N4) | P |
-| ADM-005 | Alto | Feedback de erro (N9) | P |
-| ADM-006 | Alto | Feedback / integridade do CV | P |
-| ADM-007 | Alto | Controle / integridade (N3, N9) | M |
-| ADM-008 | Alto | Teclado / foco (upload) | P |
-| ADM-009 | Alto | Rótulos de formulário | M |
-| ADM-010 | Alto | Nome acessível | P |
-| ADM-011 | Alto | Modal / teclado / foco | M |
-| ADM-012 | Alto | Status / live region | P |
-| ADM-013 | Alto | Prevenção de erros (N5) / controle (N3) | M |
-| ADM-014 | Alto | Perda de dados (N5) | M |
-| ADM-015 | Alto | Contraste (texto) | P |
-| ADM-016 | Alto | Contraste (seleção) | P |
-| ADM-017 | Alto | Teclado (CV builder) | P |
-| ADM-018 | Alto | Foco visível | P |
-| ADM-019 | Alto | Hover-only / foco / toque | P |
-| ADM-020 | Alto | Prevenção de erros (N5) / efeitos colaterais | M |
-| ADM-021 | Alto | Consistência / rótulos (N4, N2) | P |
-| ADM-022 | Alto | Dados / rótulo errado | P |
-| ADM-023 | Alto | Manutenção / repositório | M |
-| ADM-024 | Alto | Teclado / alternativa (N7) | P |
-| ADM-025 | Alto | Segurança / operação | P |
-| ADM-026 | Alto | Destrutivo / bug | P |
-| ADM-027 | Alto | Feedback de upload (N1, N9) | M |
-| CV-001 | Alto | Metadados do PDF (ATS) | P |
-| CV-002 | Alto | Links clicáveis | P |
-| CV-003 | Alto | Ordem de leitura / colunas | G |
-| CV-004 | Alto | Fidelidade às flags de seção | M |
-| CV-005 | Alto | Idioma do conteúdo | P |
-| CV-006 | Alto | Dado preenchido não sai | M |
-| HOME-002 | Alto | Movimento | P |
-| HOME-003 | Alto | Semântica / link | P |
-| HOME-004 | Alto | Feedback de status | P |
-| HOME-005 | Alto | Nome acessível | P |
-| HOME-006 | Alto | Rótulo de campo | P |
-| HOME-007 | Alto | Foco visível | P |
-| HOME-008 | Alto | Áudio / controle do usuário | M |
-| HOME-009 | Alto | Estado de erro | P |
-| HOME-010 | Alto | Performance (LCP) | M |
-| HOME-011 | Alto | SSR / CWV / SEO | M |
-| HOME-012 | Alto | Idioma da página | P |
-| HOME-013 | Alto | Navegação por teclado | P |
-| HOME-014 | Alto | Movimento / reduced motion | M |
-| HOME-015 | Alto | Performance (INP / CPU) | M |
-| HOME-016 | Alto | Estado de erro / vazio | P |
-| HOME-017 | Alto | i18n | P |
-| HOME-018 | Alto | Fluxo / CTA quebrado | P |
-| HOME-019 | Alto | Contraste | P |
-| HOME-020 | Alto | Contraste | P |
-| HOME-021 | Alto | Contraste | P |
-| HOME-022 | Alto | Contraste | P |
-| HOME-023 | Alto | Teclado / região rolável | P |
-| HOME-024 | Alto | Contraste sobre imagem | M |
-| HOME-025 | Alto | Movimento / mídia | P |
-| LEG-003 | Alto | Renderização / SEO | M |
-| LEG-004 | Alto | i18n / conteúdo | P |
-| LEG-005 | Alto | Idioma da página | P |
-| LEG-006 | Alto | Chat / lógica | M |
-| LEG-007 | Alto | Leitor de tela / status | P |
-| LEG-008 | Alto | Formulário / nome acessível | P |
-| LEG-009 | Alto | Privacidade | P |
-| LEG-010 | Alto | Segurança / custo | P |
-| LEG-011 | Alto | Segurança / custo | M |
-| LEG-017 | Alto | Teclado / 2.1.1 | P |
-| LEG-023 | Alto | Teclado / hover / 1.4.13 | M |
-| LEG-031 | Alto | Performance / dados móveis | M |
-| LEG-035 | Alto | Bundle / performance | G |
-| LEG-038 | Alto | SEO / metadados | M |
-| LEG-039 | Alto | Privacidade / dado pessoal | P |
-| PAG-005 | Alto | Teclado (cards) | P |
-| PAG-006 | Alto | Modal (semântica) | P |
-| PAG-007 | Alto | Modal (foco) | M |
-| PAG-008 | Alto | Modal (botões sem nome) | P |
-| PAG-009 | Alto | Modal (mídia) | P |
-| PAG-010 | Alto | i18n (CTA do modal) | P |
-| PAG-011 | Alto | Contraste (modal, tema claro) | P |
-| PAG-012 | Alto | Contraste (global, texto de apoio) | P |
-| PAG-013 | Alto | Contraste (inputs) | P |
-| PAG-014 | Alto | Foco (formulário) | P |
-| PAG-015 | Alto | Status (live region) | P |
-| PAG-016 | Alto | Mensagens de erro (i18n e clareza) | M |
-| PAG-017 | Alto | Validação nativa x customizada | P |
-| PAG-018 | Alto | Estados de erro (projetos) | P |
-| PAG-019 | Alto | Erro mascarado como vazio (experiências) | P |
-| PAG-020 | Alto | Abas sem semântica | P |
-| PAG-021 | Alto | Movimento (reduced motion) | M |
-| PAG-022 | Alto | Idioma do documento | P |
-| PAG-023 | Alto | Seletor de idioma sem nome | P |
-| PAG-024 | Alto | Botões de ícone sem nome | P |
-| PAG-025 | Alto | i18n (v2 inteiro) | M |
-| PAG-026 | Alto | Visualização solar (HUD) | M |
-| PAG-027 | Alto | Solar: botão Voltar (alvo e nome) | P |
-| PAG-028 | Alto | Solar: contraste dos dados | P |
-| PAG-029 | Alto | Constelação (tooltip em inglês) | P |
-| PAG-030 | Alto | Circuito (contraste e hover) | P |
-| PAG-031 | Alto | Timeline (texto miúdo e contraste) | P |
-| PAG-032 | Alto | Timeline (overflow em mobile, a verificar) | M |
-| PAG-033 | Alto | 3D sem fallback de WebGL | P |
-| PAG-034 | Alto | Performance 3D (mobile) | M |
-| PAG-035 | Alto | Página de teste pública | P |
-| PAG-089 | Alto | Segurança (fora do escopo UX, observado) | P |
-| ADM-028 | Médio | Upload (cancelar) | P |
-| ADM-029 | Médio | Upload / nomenclatura | P |
-| ADM-030 | Médio | Feedback / erro silencioso (N9) | P |
-| ADM-031 | Médio | Feedback (N9) | P |
-| ADM-033 | Médio | Rótulos repetidos (2.4.6, 2.4.4) | P |
-| ADM-034 | Médio | Tabelas (1.3.1) | P |
-| ADM-035 | Médio | Prevenção de duplo envio (N5) | P |
-| ADM-036 | Médio | Estados vazios (N1) | P |
-| ADM-037 | Médio | Busca / filtro / paginação (N7) | M |
-| ADM-038 | Médio | Ordenação (N7) | M |
-| ADM-039 | Médio | Validação numérica | P |
-| ADM-040 | Médio | Truncamento (N6) | P |
-| ADM-041 | Médio | Legibilidade | P |
-| ADM-042 | Médio | Estado selecionado só por cor | P |
-| ADM-043 | Médio | Classe Tailwind inválida (feedback visual) | P |
-| ADM-044 | Médio | Classes dinâmicas que o Tailwind não gera | M |
-| ADM-045 | Médio | Ambiguidade de rótulo (N2) | P |
-| ADM-046 | Médio | Link enganoso / nova aba | P |
-| ADM-047 | Médio | Modelo mental (N4, N2) | M |
-| ADM-048 | Médio | Idioma da interface (N4) | M |
-| ADM-049 | Médio | Dados pessoais no bundle (privacidade) | P |
-| ADM-050 | Médio | Acoplamento por rótulo | P |
-| ADM-051 | Médio | Perda de edição (N5) | M |
-| ADM-052 | Médio | Fallback silencioso | P |
-| ADM-055 | Médio | Custo / exposição pública | M |
-| ADM-056 | Médio | Localização incompleta (latente) | P |
-| ADM-057 | Médio | Consistência de idiomas | M |
-| ADM-058 | Médio | Tema: duas fontes de verdade e código morto | M |
-| ADM-059 | Médio | Tema claro (controle nativo) | P |
-| ADM-060 | Médio | Estado ativo do menu | P |
-| ADM-061 | Médio | Estado de carregamento (N1, 4.1.3) | P |
-| ADM-062 | Médio | Dados de formulário vs CV (consistência) | M |
-| CV-007 | Médio | Idioma do conteúdo | P |
-| CV-008 | Médio | Fidelidade prévia x PDF (fonte) | M |
-| CV-009 | Médio | Tamanho mínimo de fonte | P |
-| CV-010 | Médio | Contraste | P |
-| CV-011 | Médio | Fontes embutidas / caracteres | M |
-| CV-012 | Médio | Quebra de página | P |
-| CV-013 | Médio | Estrutura semântica (seções) | P |
-| CV-014 | Médio | Terminologia (ATS) | P |
-| CV-015 | Médio | Conteúdo cortado sem aviso | M |
-| CV-016 | Médio | Duplicação de código | G |
-| CV-017 | Médio | Layout multipágina | M |
-| HOME-026 | Médio | Foco oculto | P |
-| HOME-027 | Médio | Estrutura de títulos | P |
-| HOME-028 | Médio | Alvo de toque | P |
-| HOME-029 | Médio | Nome / estado | P |
-| HOME-030 | Médio | Legibilidade | P |
-| HOME-031 | Médio | Tipografia responsiva | M |
-| HOME-032 | Médio | Responsivo (2560px) | M |
-| HOME-033 | Médio | Reflow / scroll horizontal | P |
-| HOME-034 | Médio | Sobreposição | M |
-| HOME-035 | Médio | Contraste (texto grande) | P |
-| HOME-036 | Médio | Contraste (número) | P |
-| HOME-037 | Médio | Controle / navegação | M |
-| HOME-038 | Médio | Movimento / scroll | P |
-| HOME-039 | Médio | i18n | P |
-| HOME-040 | Médio | i18n | P |
-| HOME-041 | Médio | i18n / copy | P |
-| HOME-042 | Médio | Lógica do chat | P |
-| HOME-043 | Médio | Performance (rede) | P |
-| HOME-044 | Médio | Estilo (anti-slop) | P |
-| LEG-012 | Médio | Chat / concorrência | P |
-| LEG-013 | Médio | Segurança (entrada admin) | M |
-| LEG-015 | Médio | Fragmentação | M |
-| LEG-016 | Médio | Navegação / semântica | M |
-| LEG-018 | Médio | Leitor de tela / estado | P |
-| LEG-019 | Médio | Nome acessível | P |
-| LEG-020 | Médio | Flash de tema (FOUC) | M |
-| LEG-021 | Médio | Tema conflitante | P |
-| LEG-022 | Médio | Conteúdo fixo | P |
-| LEG-024 | Médio | Movimento automático | P |
-| LEG-025 | Médio | Estado de erro | P |
-| LEG-026 | Médio | Autoplay / gesto | P |
-| LEG-027 | Médio | Velocidade de fala | M |
-| LEG-028 | Médio | Áudio após navegação | P |
-| LEG-029 | Médio | Recursos / memória | P |
-| LEG-032 | Médio | Redundância | P |
-| LEG-033 | Médio | Imagem / next/image | M |
-| LEG-034 | Médio | Rede / CLS | M |
-| LEG-040 | Médio | Artefatos públicos | M |
-| LEG-041 | Médio | Semântica / links | P |
-| LEG-042 | Médio | Disclosure / ARIA | P |
-| LEG-043 | Médio | Gráfico acessível | M |
-| LEG-044 | Médio | Movimento (AAA) | P |
-| LEG-045 | Médio | Transparência de IA | P |
-| LEG-046 | Médio | Navegação por teclado / 2.4.1 | P |
-| LEG-056 | Médio | Duplicação de UI v2 | M |
-| LEG-057 | Médio | Admin via link GET | P |
-| LEG-058 | Médio | Fragmentação de rotas indexáveis | P |
-| LEG-059 | Médio | Chat / exposição de config | P |
-| PAG-036 | Médio | Modelo mental (8 visualizações) | M |
-| PAG-037 | Médio | Copy inconsistente | P |
-| PAG-038 | Médio | Comparador: seletores sem estado | P |
-| PAG-039 | Médio | Comparador: loading sem nome | P |
-| PAG-040 | Médio | Comparador: textos misturados | P |
-| PAG-041 | Médio | Troca de visualização remonta o WebGL | M |
-| PAG-042 | Médio | Tooltip 3D cobre a cena | P |
-| PAG-043 | Médio | Tooltip 3D sem live region | P |
-| PAG-044 | Médio | Animação infinita 3D (2.2.2) | M |
-| PAG-045 | Médio | Alvos 3D minúsculos | M |
-| PAG-046 | Médio | Experiências: pulso infinito | P |
-| PAG-047 | Médio | Experiências: scroll forçado | P |
-| PAG-048 | Médio | Experiências: conteúdo oculto até o scroll | M |
-| PAG-049 | Médio | Projetos: hover de vídeo sem alternativa | P |
-| PAG-050 | Médio | Modal: vídeo com autoplay em loop | P |
-| PAG-051 | Médio | Projetos: estados vazios ausentes | P |
-| PAG-052 | Médio | Projetos: contraste da barra de linguagens (claro) | P |
-| PAG-053 | Médio | Modal: sem navegação entre projetos | M |
-| PAG-054 | Médio | Contatos: e-mail não visível | P |
-| PAG-055 | Médio | Contatos: "Copiado!" sem verificação | P |
-| PAG-056 | Médio | Formulário: autocomplete ausente | P |
-| PAG-057 | Médio | Formulário: foco perdido durante envio | P |
-| PAG-058 | Médio | Formulário: anti-spam | M |
-| PAG-059 | Médio | Cartão de download de CV | P |
-| PAG-060 | Médio | `/cv`: iframe sem feedback | P |
-| PAG-061 | Médio | Projetos: stats em 320px (a verificar) | P |
-| PAG-062 | Médio | Modal: botão fechar sobre o título (320px, a verificar) | P |
-| PAG-063 | Médio | Projetos: heading ausente na seção showcase | P |
-| PAG-092 | Médio | Contatos: `setTimeout` sem limpeza | P |
-| ADM-032 | Baixo | Bug (verificação de resposta) | P |
-| ADM-053 | Baixo | Contrato de API | P |
-| ADM-054 | Baixo | Desempenho | P |
-| ADM-063 | Baixo | Login Basic | M |
-| ADM-064 | Baixo | Robustez | P |
-| ADM-065 | Baixo | Movimento | P |
-| ADM-066 | Baixo | Manutenção | P |
-| ADM-067 | Baixo | Feedback de erro do PDF | P |
-| ADM-068 | Baixo | Tipagem / manutenção | M |
-| CV-018 | Baixo | Texto extraído (ATS) | P |
-| CV-019 | Baixo | Consistência de rótulos | P |
-| CV-020 | Baixo | Consistência prévia x PDF (rótulo) | P |
-| CV-021 | Baixo | Código morto | P |
-| CV-022 | Baixo | Formato de telefone | P |
-| HOME-045 | Baixo | Estilo (anti-slop) | P |
-| HOME-046 | Baixo | Tailwind | P |
-| HOME-047 | Baixo | CSS | P |
-| HOME-048 | Baixo | SEO / i18n | P |
-| HOME-049 | Baixo | Copy | P |
-| HOME-050 | Baixo | Copy | P |
-| HOME-051 | Baixo | Links externos | P |
-| HOME-052 | Baixo | Performance | P |
-| HOME-053 | Baixo | Responsivo | P |
-| HOME-054 | Baixo | Peso morto | P |
-| HOME-055 | Baixo | Performance (render) | P |
-| HOME-056 | Baixo | Manutenibilidade | M |
-| HOME-057 | Baixo | Responsivo (não reativo) | P |
-| HOME-058 | Baixo | Dialog / foco | M |
-| HOME-059 | Baixo | i18n / rótulos | P |
-| HOME-060 | Baixo | Nome acessível | P |
-| HOME-061 | Baixo | Visual / tema | P |
-| HOME-062 | Baixo | Semântica | P |
-| HOME-063 | Baixo | Estilo (anti-slop) | P |
-| HOME-064 | Baixo | Performance / alt | M |
-| HOME-065 | Baixo | Contraste | P |
-| HOME-066 | Baixo | Scroll | P |
-| HOME-067 | Baixo | Tema / hidratação | P |
-| HOME-068 | Baixo | Áudio / semântica | P |
-| LEG-014 | Baixo | Bug funcional | P |
-| LEG-030 | Baixo | Feedback de erro | P |
-| LEG-036 | Baixo | Dependência morta | P |
-| LEG-037 | Baixo | Tipografia | P |
-| LEG-047 | Baixo | Estrutura de títulos | P |
-| LEG-048 | Baixo | Texto alternativo | P |
-| LEG-049 | Baixo | Affordance enganosa | P |
-| LEG-050 | Baixo | Código / estilo | P |
-| LEG-051 | Baixo | Código morto / fragmentação | P |
-| LEG-052 | Baixo | Duplicação de rota | P |
-| LEG-053 | Baixo | Rota órfã | P |
-| LEG-054 | Baixo | Entrada do usuário | P |
-| LEG-055 | Baixo | Sobreposição visual | P |
-| PAG-064 | Baixo | Experiências: salto de nível de título | P |
-| PAG-065 | Baixo | Experiências: destaque só por cor | P |
-| PAG-066 | Baixo | Blob decorativo (anti-AI-slop) | P |
-| PAG-067 | Baixo | Animação acima de 400ms | P |
-| PAG-068 | Baixo | Três famílias de fonte | P |
-| PAG-069 | Baixo | Ícones SVG decorativos sem `aria-hidden` | P |
-| PAG-070 | Baixo | Emoji como ícone | P |
-| PAG-071 | Baixo | Código duplicado e morto (projetos) | P |
-| PAG-072 | Baixo | Carregamento sequencial de ícones | P |
-| PAG-073 | Baixo | Texto truncado sem título | P |
-| PAG-074 | Baixo | Cards clicáveis sem ação | P |
-| PAG-075 | Baixo | Experiências: refetch por idioma inexistente | P |
-| PAG-076 | Baixo | Experiências: chamadas em série por repo | P |
-| PAG-077 | Baixo | Experiências: espaço inferior excessivo | P |
-| PAG-078 | Baixo | Modal: alvo de toque de 40px | P |
-| PAG-079 | Baixo | Links externos sem aviso de nova aba | P |
-| PAG-080 | Baixo | `/cv`: `lang` não validado e `useSearchParams` sem Suspense | P |
-| PAG-081 | Baixo | Constelação: dourado sem legenda | P |
-| PAG-082 | Baixo | Solar: legenda com emoji de planeta | P |
-| PAG-083 | Baixo | Solar: ícone com caminho diferente | P |
-| PAG-084 | Baixo | Órfão: geometria recriada a cada render | P |
-| PAG-085 | Baixo | Pulso de hover de mesmo nome do grupo | P |
-| PAG-086 | Baixo | Projetos: índice do modal com id possivelmente indefinido | P |
-| PAG-087 | Baixo | Constelação: texto do tooltip com cor baixa (limite) | P |
-| PAG-088 | Baixo | Tecnologias: tradução zh da citação | P |
-| PAG-090 | Baixo | API: DDL a cada POST e `catch` vazio | P |
-| PAG-091 | Baixo | API: remetente de teste | P |
-| PAG-093 | Baixo | Contatos: número do WhatsApp troca após carregar | P |
+| ID | Sev. | Categoria | Esforço | Verificação (2026-12-29) |
+|---|---|---|---|---|
+| ADM-001 | Crítico | Segurança / controle de acesso | M | CONFIRMADO |
+| ADM-002 | Crítico | Prevenção de erros (N5) / operação | P | CONFIRMADO |
+| HOME-001 | Crítico | Acessibilidade / teclado | M | CONFIRMADO |
+| LEG-001 | Crítico | Áudio / consentimento | P | CONFIRMADO |
+| LEG-002 | Crítico | Segurança (entrada) | M | CONFIRMADO |
+| PAG-001 | Crítico | Formulário / feedback | P | CONFIRMADO |
+| PAG-002 | Crítico | Formulário / a11y | P | CONFIRMADO |
+| PAG-003 | Crítico | Alternativa textual (3D) | M | CONFIRMADO |
+| PAG-004 | Crítico | Teclado (3D e hover) | G | CONFIRMADO |
+| ADM-003 | Alto | Estado / bug funcional (N1) | P | CONFIRMADO |
+| ADM-004 | Alto | Consistência de dados (N1, N4) | P | CONFIRMADO |
+| ADM-005 | Alto | Feedback de erro (N9) | P | CONFIRMADO |
+| ADM-006 | Alto | Feedback / integridade do CV | P | CONFIRMADO |
+| ADM-007 | Alto | Controle / integridade (N3, N9) | M | CONFIRMADO |
+| ADM-008 | Alto | Teclado / foco (upload) | P | CONFIRMADO |
+| ADM-009 | Alto | Rótulos de formulário | M | CONFIRMADO |
+| ADM-010 | Alto | Nome acessível | P | CONFIRMADO |
+| ADM-011 | Alto | Modal / teclado / foco | M | CONFIRMADO |
+| ADM-012 | Alto | Status / live region | P | CONFIRMADO |
+| ADM-013 | Alto | Prevenção de erros (N5) / controle (N3) | M | CONFIRMADO |
+| ADM-014 | Alto | Perda de dados (N5) | M | CONFIRMADO |
+| ADM-015 | Alto | Contraste (texto) | P | CONFIRMADO |
+| ADM-016 | Alto | Contraste (seleção) | P | CONFIRMADO |
+| ADM-017 | Alto | Teclado (CV builder) | P | CONFIRMADO |
+| ADM-018 | Alto | Foco visível | P | CONFIRMADO |
+| ADM-019 | Alto | Hover-only / foco / toque | P | CONFIRMADO |
+| ADM-020 | Alto | Prevenção de erros (N5) / efeitos colaterais | M | CONFIRMADO |
+| ADM-021 | Alto | Consistência / rótulos (N4, N2) | P | CONFIRMADO |
+| ADM-022 | Alto | Dados / rótulo errado | P | PARCIAL |
+| ADM-023 | Alto | Manutenção / repositório | M | CONFIRMADO |
+| ADM-024 | Alto | Teclado / alternativa (N7) | P | CONFIRMADO |
+| ADM-025 | Alto | Segurança / operação | P | CONFIRMADO |
+| ADM-026 | Alto | Destrutivo / bug | P | PARCIAL |
+| ADM-027 | Alto | Feedback de upload (N1, N9) | M | CONFIRMADO |
+| CV-001 | Alto | Metadados do PDF (ATS) | P | CONFIRMADO |
+| CV-002 | Alto | Links clicáveis | P | FALSO-POSITIVO |
+| CV-003 | Alto | Ordem de leitura / colunas | G | PARCIAL |
+| CV-004 | Alto | Fidelidade às flags de seção | M | CONFIRMADO |
+| CV-005 | Alto | Idioma do conteúdo | P | CONFIRMADO |
+| CV-006 | Alto | Dado preenchido não sai | M | CONFIRMADO |
+| HOME-002 | Alto | Movimento | P | CONFIRMADO |
+| HOME-003 | Alto | Semântica / link | P | CONFIRMADO |
+| HOME-004 | Alto | Feedback de status | P | CONFIRMADO |
+| HOME-005 | Alto | Nome acessível | P | CONFIRMADO |
+| HOME-006 | Alto | Rótulo de campo | P | CONFIRMADO |
+| HOME-007 | Alto | Foco visível | P | CONFIRMADO |
+| HOME-008 | Alto | Áudio / controle do usuário | M | CONFIRMADO |
+| HOME-009 | Alto | Estado de erro | P | CONFIRMADO |
+| HOME-010 | Alto | Performance (LCP) | M | CONFIRMADO |
+| HOME-011 | Alto | SSR / CWV / SEO | M | CONFIRMADO |
+| HOME-012 | Alto | Idioma da página | P | CONFIRMADO |
+| HOME-013 | Alto | Navegação por teclado | P | CONFIRMADO |
+| HOME-014 | Alto | Movimento / reduced motion | M | CONFIRMADO |
+| HOME-015 | Alto | Performance (INP / CPU) | M | CONFIRMADO |
+| HOME-016 | Alto | Estado de erro / vazio | P | CONFIRMADO |
+| HOME-017 | Alto | i18n | P | CONFIRMADO |
+| HOME-018 | Alto | Fluxo / CTA quebrado | P | CONFIRMADO |
+| HOME-019 | Alto | Contraste | P | CONFIRMADO |
+| HOME-020 | Alto | Contraste | P | CONFIRMADO |
+| HOME-021 | Alto | Contraste | P | PARCIAL |
+| HOME-022 | Alto | Contraste | P | CONFIRMADO |
+| HOME-023 | Alto | Teclado / região rolável | P | CONFIRMADO |
+| HOME-024 | Alto | Contraste sobre imagem | M | PARCIAL |
+| HOME-025 | Alto | Movimento / mídia | P | CONFIRMADO |
+| LEG-003 | Alto | Renderização / SEO | M | CONFIRMADO |
+| LEG-004 | Alto | i18n / conteúdo | P | PARCIAL |
+| LEG-005 | Alto | Idioma da página | P | CONFIRMADO |
+| LEG-006 | Alto | Chat / lógica | M | CONFIRMADO |
+| LEG-007 | Alto | Leitor de tela / status | P | CONFIRMADO |
+| LEG-008 | Alto | Formulário / nome acessível | P | CONFIRMADO |
+| LEG-009 | Alto | Privacidade | P | CONFIRMADO |
+| LEG-010 | Alto | Segurança / custo | P | CONFIRMADO |
+| LEG-011 | Alto | Segurança / custo | M | CONFIRMADO |
+| LEG-017 | Alto | Teclado / 2.1.1 | P | CONFIRMADO-LINHA-DIFERENTE |
+| LEG-023 | Alto | Teclado / hover / 1.4.13 | M | CONFIRMADO |
+| LEG-031 | Alto | Performance / dados móveis | M | PARCIAL |
+| LEG-035 | Alto | Bundle / performance | G | PARCIAL |
+| LEG-038 | Alto | SEO / metadados | M | CONFIRMADO |
+| LEG-039 | Alto | Privacidade / dado pessoal | P | CONFIRMADO |
+| PAG-005 | Alto | Teclado (cards) | P | CONFIRMADO |
+| PAG-006 | Alto | Modal (semântica) | P | CONFIRMADO |
+| PAG-007 | Alto | Modal (foco) | M | CONFIRMADO |
+| PAG-008 | Alto | Modal (botões sem nome) | P | CONFIRMADO |
+| PAG-009 | Alto | Modal (mídia) | P | CONFIRMADO |
+| PAG-010 | Alto | i18n (CTA do modal) | P | CONFIRMADO |
+| PAG-011 | Alto | Contraste (modal, tema claro) | P | CONFIRMADO |
+| PAG-012 | Alto | Contraste (global, texto de apoio) | P | CONFIRMADO |
+| PAG-013 | Alto | Contraste (inputs) | P | CONFIRMADO |
+| PAG-014 | Alto | Foco (formulário) | P | CONFIRMADO |
+| PAG-015 | Alto | Status (live region) | P | CONFIRMADO |
+| PAG-016 | Alto | Mensagens de erro (i18n e clareza) | M | CONFIRMADO |
+| PAG-017 | Alto | Validação nativa x customizada | P | CONFIRMADO |
+| PAG-018 | Alto | Estados de erro (projetos) | P | CONFIRMADO |
+| PAG-019 | Alto | Erro mascarado como vazio (experiências) | P | CONFIRMADO |
+| PAG-020 | Alto | Abas sem semântica | P | CONFIRMADO |
+| PAG-021 | Alto | Movimento (reduced motion) | M | CONFIRMADO |
+| PAG-022 | Alto | Idioma do documento | P | CONFIRMADO |
+| PAG-023 | Alto | Seletor de idioma sem nome | P | CONFIRMADO-LINHA-DIFERENTE |
+| PAG-024 | Alto | Botões de ícone sem nome | P | FALSO-POSITIVO |
+| PAG-025 | Alto | i18n (v2 inteiro) | M | PARCIAL |
+| PAG-026 | Alto | Visualização solar (HUD) | M | CONFIRMADO |
+| PAG-027 | Alto | Solar: botão Voltar (alvo e nome) | P | CONFIRMADO |
+| PAG-028 | Alto | Solar: contraste dos dados | P | CONFIRMADO |
+| PAG-029 | Alto | Constelação (tooltip em inglês) | P | CONFIRMADO |
+| PAG-030 | Alto | Circuito (contraste e hover) | P | CONFIRMADO |
+| PAG-031 | Alto | Timeline (texto miúdo e contraste) | P | CONFIRMADO |
+| PAG-032 | Alto | Timeline (overflow em mobile, a verificar) | M | PARCIAL |
+| PAG-033 | Alto | 3D sem fallback de WebGL | P | CONFIRMADO |
+| PAG-034 | Alto | Performance 3D (mobile) | M | PARCIAL |
+| PAG-035 | Alto | Página de teste pública | P | CONFIRMADO |
+| PAG-089 | Alto | Segurança (fora do escopo UX, observado) | P | CONFIRMADO-LINHA-DIFERENTE |
+| ADM-028 | Médio | Upload (cancelar) | P | não verificado (Médio/Baixo) |
+| ADM-029 | Médio | Upload / nomenclatura | P | não verificado (Médio/Baixo) |
+| ADM-030 | Médio | Feedback / erro silencioso (N9) | P | não verificado (Médio/Baixo) |
+| ADM-031 | Médio | Feedback (N9) | P | não verificado (Médio/Baixo) |
+| ADM-033 | Médio | Rótulos repetidos (2.4.6, 2.4.4) | P | não verificado (Médio/Baixo) |
+| ADM-034 | Médio | Tabelas (1.3.1) | P | não verificado (Médio/Baixo) |
+| ADM-035 | Médio | Prevenção de duplo envio (N5) | P | não verificado (Médio/Baixo) |
+| ADM-036 | Médio | Estados vazios (N1) | P | não verificado (Médio/Baixo) |
+| ADM-037 | Médio | Busca / filtro / paginação (N7) | M | não verificado (Médio/Baixo) |
+| ADM-038 | Médio | Ordenação (N7) | M | não verificado (Médio/Baixo) |
+| ADM-039 | Médio | Validação numérica | P | não verificado (Médio/Baixo) |
+| ADM-040 | Médio | Truncamento (N6) | P | não verificado (Médio/Baixo) |
+| ADM-041 | Médio | Legibilidade | P | não verificado (Médio/Baixo) |
+| ADM-042 | Médio | Estado selecionado só por cor | P | não verificado (Médio/Baixo) |
+| ADM-043 | Médio | Classe Tailwind inválida (feedback visual) | P | não verificado (Médio/Baixo) |
+| ADM-044 | Médio | Classes dinâmicas que o Tailwind não gera | M | não verificado (Médio/Baixo) |
+| ADM-045 | Médio | Ambiguidade de rótulo (N2) | P | não verificado (Médio/Baixo) |
+| ADM-046 | Médio | Link enganoso / nova aba | P | não verificado (Médio/Baixo) |
+| ADM-047 | Médio | Modelo mental (N4, N2) | M | não verificado (Médio/Baixo) |
+| ADM-048 | Médio | Idioma da interface (N4) | M | não verificado (Médio/Baixo) |
+| ADM-049 | Médio | Dados pessoais no bundle (privacidade) | P | não verificado (Médio/Baixo) |
+| ADM-050 | Médio | Acoplamento por rótulo | P | não verificado (Médio/Baixo) |
+| ADM-051 | Médio | Perda de edição (N5) | M | não verificado (Médio/Baixo) |
+| ADM-052 | Médio | Fallback silencioso | P | não verificado (Médio/Baixo) |
+| ADM-055 | Médio | Custo / exposição pública | M | não verificado (Médio/Baixo) |
+| ADM-056 | Médio | Localização incompleta (latente) | P | não verificado (Médio/Baixo) |
+| ADM-057 | Médio | Consistência de idiomas | M | não verificado (Médio/Baixo) |
+| ADM-058 | Médio | Tema: duas fontes de verdade e código morto | M | não verificado (Médio/Baixo) |
+| ADM-059 | Médio | Tema claro (controle nativo) | P | não verificado (Médio/Baixo) |
+| ADM-060 | Médio | Estado ativo do menu | P | não verificado (Médio/Baixo) |
+| ADM-061 | Médio | Estado de carregamento (N1, 4.1.3) | P | não verificado (Médio/Baixo) |
+| ADM-062 | Médio | Dados de formulário vs CV (consistência) | M | não verificado (Médio/Baixo) |
+| CV-007 | Médio | Idioma do conteúdo | P | não verificado (Médio/Baixo) |
+| CV-008 | Médio | Fidelidade prévia x PDF (fonte) | M | não verificado (Médio/Baixo) |
+| CV-009 | Médio | Tamanho mínimo de fonte | P | não verificado (Médio/Baixo) |
+| CV-010 | Médio | Contraste | P | não verificado (Médio/Baixo) |
+| CV-011 | Médio | Fontes embutidas / caracteres | M | não verificado (Médio/Baixo) |
+| CV-012 | Médio | Quebra de página | P | não verificado (Médio/Baixo) |
+| CV-013 | Médio | Estrutura semântica (seções) | P | não verificado (Médio/Baixo) |
+| CV-014 | Médio | Terminologia (ATS) | P | não verificado (Médio/Baixo) |
+| CV-015 | Médio | Conteúdo cortado sem aviso | M | não verificado (Médio/Baixo) |
+| CV-016 | Médio | Duplicação de código | G | não verificado (Médio/Baixo) |
+| CV-017 | Médio | Layout multipágina | M | não verificado (Médio/Baixo) |
+| HOME-026 | Médio | Foco oculto | P | não verificado (Médio/Baixo) |
+| HOME-027 | Médio | Estrutura de títulos | P | não verificado (Médio/Baixo) |
+| HOME-028 | Médio | Alvo de toque | P | não verificado (Médio/Baixo) |
+| HOME-029 | Médio | Nome / estado | P | não verificado (Médio/Baixo) |
+| HOME-030 | Médio | Legibilidade | P | não verificado (Médio/Baixo) |
+| HOME-031 | Médio | Tipografia responsiva | M | não verificado (Médio/Baixo) |
+| HOME-032 | Médio | Responsivo (2560px) | M | não verificado (Médio/Baixo) |
+| HOME-033 | Médio | Reflow / scroll horizontal | P | não verificado (Médio/Baixo) |
+| HOME-034 | Médio | Sobreposição | M | não verificado (Médio/Baixo) |
+| HOME-035 | Médio | Contraste (texto grande) | P | não verificado (Médio/Baixo) |
+| HOME-036 | Médio | Contraste (número) | P | não verificado (Médio/Baixo) |
+| HOME-037 | Médio | Controle / navegação | M | não verificado (Médio/Baixo) |
+| HOME-038 | Médio | Movimento / scroll | P | não verificado (Médio/Baixo) |
+| HOME-039 | Médio | i18n | P | não verificado (Médio/Baixo) |
+| HOME-040 | Médio | i18n | P | não verificado (Médio/Baixo) |
+| HOME-041 | Médio | i18n / copy | P | não verificado (Médio/Baixo) |
+| HOME-042 | Médio | Lógica do chat | P | não verificado (Médio/Baixo) |
+| HOME-043 | Médio | Performance (rede) | P | não verificado (Médio/Baixo) |
+| HOME-044 | Médio | Estilo (anti-slop) | P | não verificado (Médio/Baixo) |
+| LEG-012 | Médio | Chat / concorrência | P | não verificado (Médio/Baixo) |
+| LEG-013 | Médio | Segurança (entrada admin) | M | não verificado (Médio/Baixo) |
+| LEG-015 | Médio | Fragmentação | M | não verificado (Médio/Baixo) |
+| LEG-016 | Médio | Navegação / semântica | M | não verificado (Médio/Baixo) |
+| LEG-018 | Médio | Leitor de tela / estado | P | não verificado (Médio/Baixo) |
+| LEG-019 | Médio | Nome acessível | P | não verificado (Médio/Baixo) |
+| LEG-020 | Médio | Flash de tema (FOUC) | M | não verificado (Médio/Baixo) |
+| LEG-021 | Médio | Tema conflitante | P | não verificado (Médio/Baixo) |
+| LEG-022 | Médio | Conteúdo fixo | P | não verificado (Médio/Baixo) |
+| LEG-024 | Médio | Movimento automático | P | não verificado (Médio/Baixo) |
+| LEG-025 | Médio | Estado de erro | P | não verificado (Médio/Baixo) |
+| LEG-026 | Médio | Autoplay / gesto | P | não verificado (Médio/Baixo) |
+| LEG-027 | Médio | Velocidade de fala | M | não verificado (Médio/Baixo) |
+| LEG-028 | Médio | Áudio após navegação | P | não verificado (Médio/Baixo) |
+| LEG-029 | Médio | Recursos / memória | P | não verificado (Médio/Baixo) |
+| LEG-032 | Médio | Redundância | P | não verificado (Médio/Baixo) |
+| LEG-033 | Médio | Imagem / next/image | M | não verificado (Médio/Baixo) |
+| LEG-034 | Médio | Rede / CLS | M | não verificado (Médio/Baixo) |
+| LEG-040 | Médio | Artefatos públicos | M | não verificado (Médio/Baixo) |
+| LEG-041 | Médio | Semântica / links | P | não verificado (Médio/Baixo) |
+| LEG-042 | Médio | Disclosure / ARIA | P | não verificado (Médio/Baixo) |
+| LEG-043 | Médio | Gráfico acessível | M | não verificado (Médio/Baixo) |
+| LEG-044 | Médio | Movimento (AAA) | P | não verificado (Médio/Baixo) |
+| LEG-045 | Médio | Transparência de IA | P | não verificado (Médio/Baixo) |
+| LEG-046 | Médio | Navegação por teclado / 2.4.1 | P | não verificado (Médio/Baixo) |
+| LEG-056 | Médio | Duplicação de UI v2 | M | não verificado (Médio/Baixo) |
+| LEG-057 | Médio | Admin via link GET | P | não verificado (Médio/Baixo) |
+| LEG-058 | Médio | Fragmentação de rotas indexáveis | P | não verificado (Médio/Baixo) |
+| LEG-059 | Médio | Chat / exposição de config | P | não verificado (Médio/Baixo) |
+| PAG-036 | Médio | Modelo mental (8 visualizações) | M | não verificado (Médio/Baixo) |
+| PAG-037 | Médio | Copy inconsistente | P | não verificado (Médio/Baixo) |
+| PAG-038 | Médio | Comparador: seletores sem estado | P | não verificado (Médio/Baixo) |
+| PAG-039 | Médio | Comparador: loading sem nome | P | não verificado (Médio/Baixo) |
+| PAG-040 | Médio | Comparador: textos misturados | P | não verificado (Médio/Baixo) |
+| PAG-041 | Médio | Troca de visualização remonta o WebGL | M | não verificado (Médio/Baixo) |
+| PAG-042 | Médio | Tooltip 3D cobre a cena | P | não verificado (Médio/Baixo) |
+| PAG-043 | Médio | Tooltip 3D sem live region | P | não verificado (Médio/Baixo) |
+| PAG-044 | Médio | Animação infinita 3D (2.2.2) | M | não verificado (Médio/Baixo) |
+| PAG-045 | Médio | Alvos 3D minúsculos | M | não verificado (Médio/Baixo) |
+| PAG-046 | Médio | Experiências: pulso infinito | P | não verificado (Médio/Baixo) |
+| PAG-047 | Médio | Experiências: scroll forçado | P | não verificado (Médio/Baixo) |
+| PAG-048 | Médio | Experiências: conteúdo oculto até o scroll | M | não verificado (Médio/Baixo) |
+| PAG-049 | Médio | Projetos: hover de vídeo sem alternativa | P | não verificado (Médio/Baixo) |
+| PAG-050 | Médio | Modal: vídeo com autoplay em loop | P | não verificado (Médio/Baixo) |
+| PAG-051 | Médio | Projetos: estados vazios ausentes | P | não verificado (Médio/Baixo) |
+| PAG-052 | Médio | Projetos: contraste da barra de linguagens (claro) | P | não verificado (Médio/Baixo) |
+| PAG-053 | Médio | Modal: sem navegação entre projetos | M | não verificado (Médio/Baixo) |
+| PAG-054 | Médio | Contatos: e-mail não visível | P | não verificado (Médio/Baixo) |
+| PAG-055 | Médio | Contatos: "Copiado!" sem verificação | P | não verificado (Médio/Baixo) |
+| PAG-056 | Médio | Formulário: autocomplete ausente | P | não verificado (Médio/Baixo) |
+| PAG-057 | Médio | Formulário: foco perdido durante envio | P | não verificado (Médio/Baixo) |
+| PAG-058 | Médio | Formulário: anti-spam | M | não verificado (Médio/Baixo) |
+| PAG-059 | Médio | Cartão de download de CV | P | não verificado (Médio/Baixo) |
+| PAG-060 | Médio | `/cv`: iframe sem feedback | P | não verificado (Médio/Baixo) |
+| PAG-061 | Médio | Projetos: stats em 320px (a verificar) | P | não verificado (Médio/Baixo) |
+| PAG-062 | Médio | Modal: botão fechar sobre o título (320px, a verificar) | P | não verificado (Médio/Baixo) |
+| PAG-063 | Médio | Projetos: heading ausente na seção showcase | P | não verificado (Médio/Baixo) |
+| PAG-092 | Médio | Contatos: `setTimeout` sem limpeza | P | não verificado (Médio/Baixo) |
+| ADM-032 | Baixo | Bug (verificação de resposta) | P | não verificado (Médio/Baixo) |
+| ADM-053 | Baixo | Contrato de API | P | não verificado (Médio/Baixo) |
+| ADM-054 | Baixo | Desempenho | P | não verificado (Médio/Baixo) |
+| ADM-063 | Baixo | Login Basic | M | não verificado (Médio/Baixo) |
+| ADM-064 | Baixo | Robustez | P | não verificado (Médio/Baixo) |
+| ADM-065 | Baixo | Movimento | P | não verificado (Médio/Baixo) |
+| ADM-066 | Baixo | Manutenção | P | não verificado (Médio/Baixo) |
+| ADM-067 | Baixo | Feedback de erro do PDF | P | não verificado (Médio/Baixo) |
+| ADM-068 | Baixo | Tipagem / manutenção | M | não verificado (Médio/Baixo) |
+| CV-018 | Baixo | Texto extraído (ATS) | P | não verificado (Médio/Baixo) |
+| CV-019 | Baixo | Consistência de rótulos | P | não verificado (Médio/Baixo) |
+| CV-020 | Baixo | Consistência prévia x PDF (rótulo) | P | não verificado (Médio/Baixo) |
+| CV-021 | Baixo | Código morto | P | não verificado (Médio/Baixo) |
+| CV-022 | Baixo | Formato de telefone | P | não verificado (Médio/Baixo) |
+| HOME-045 | Baixo | Estilo (anti-slop) | P | não verificado (Médio/Baixo) |
+| HOME-046 | Baixo | Tailwind | P | não verificado (Médio/Baixo) |
+| HOME-047 | Baixo | CSS | P | não verificado (Médio/Baixo) |
+| HOME-048 | Baixo | SEO / i18n | P | não verificado (Médio/Baixo) |
+| HOME-049 | Baixo | Copy | P | não verificado (Médio/Baixo) |
+| HOME-050 | Baixo | Copy | P | não verificado (Médio/Baixo) |
+| HOME-051 | Baixo | Links externos | P | não verificado (Médio/Baixo) |
+| HOME-052 | Baixo | Performance | P | não verificado (Médio/Baixo) |
+| HOME-053 | Baixo | Responsivo | P | não verificado (Médio/Baixo) |
+| HOME-054 | Baixo | Peso morto | P | não verificado (Médio/Baixo) |
+| HOME-055 | Baixo | Performance (render) | P | não verificado (Médio/Baixo) |
+| HOME-056 | Baixo | Manutenibilidade | M | não verificado (Médio/Baixo) |
+| HOME-057 | Baixo | Responsivo (não reativo) | P | não verificado (Médio/Baixo) |
+| HOME-058 | Baixo | Dialog / foco | M | não verificado (Médio/Baixo) |
+| HOME-059 | Baixo | i18n / rótulos | P | não verificado (Médio/Baixo) |
+| HOME-060 | Baixo | Nome acessível | P | não verificado (Médio/Baixo) |
+| HOME-061 | Baixo | Visual / tema | P | não verificado (Médio/Baixo) |
+| HOME-062 | Baixo | Semântica | P | não verificado (Médio/Baixo) |
+| HOME-063 | Baixo | Estilo (anti-slop) | P | não verificado (Médio/Baixo) |
+| HOME-064 | Baixo | Performance / alt | M | não verificado (Médio/Baixo) |
+| HOME-065 | Baixo | Contraste | P | não verificado (Médio/Baixo) |
+| HOME-066 | Baixo | Scroll | P | não verificado (Médio/Baixo) |
+| HOME-067 | Baixo | Tema / hidratação | P | não verificado (Médio/Baixo) |
+| HOME-068 | Baixo | Áudio / semântica | P | não verificado (Médio/Baixo) |
+| LEG-014 | Baixo | Bug funcional | P | não verificado (Médio/Baixo) |
+| LEG-030 | Baixo | Feedback de erro | P | não verificado (Médio/Baixo) |
+| LEG-036 | Baixo | Dependência morta | P | não verificado (Médio/Baixo) |
+| LEG-037 | Baixo | Tipografia | P | não verificado (Médio/Baixo) |
+| LEG-047 | Baixo | Estrutura de títulos | P | não verificado (Médio/Baixo) |
+| LEG-048 | Baixo | Texto alternativo | P | não verificado (Médio/Baixo) |
+| LEG-049 | Baixo | Affordance enganosa | P | não verificado (Médio/Baixo) |
+| LEG-050 | Baixo | Código / estilo | P | não verificado (Médio/Baixo) |
+| LEG-051 | Baixo | Código morto / fragmentação | P | não verificado (Médio/Baixo) |
+| LEG-052 | Baixo | Duplicação de rota | P | não verificado (Médio/Baixo) |
+| LEG-053 | Baixo | Rota órfã | P | não verificado (Médio/Baixo) |
+| LEG-054 | Baixo | Entrada do usuário | P | não verificado (Médio/Baixo) |
+| LEG-055 | Baixo | Sobreposição visual | P | não verificado (Médio/Baixo) |
+| PAG-064 | Baixo | Experiências: salto de nível de título | P | não verificado (Médio/Baixo) |
+| PAG-065 | Baixo | Experiências: destaque só por cor | P | não verificado (Médio/Baixo) |
+| PAG-066 | Baixo | Blob decorativo (anti-AI-slop) | P | não verificado (Médio/Baixo) |
+| PAG-067 | Baixo | Animação acima de 400ms | P | não verificado (Médio/Baixo) |
+| PAG-068 | Baixo | Três famílias de fonte | P | não verificado (Médio/Baixo) |
+| PAG-069 | Baixo | Ícones SVG decorativos sem `aria-hidden` | P | não verificado (Médio/Baixo) |
+| PAG-070 | Baixo | Emoji como ícone | P | não verificado (Médio/Baixo) |
+| PAG-071 | Baixo | Código duplicado e morto (projetos) | P | não verificado (Médio/Baixo) |
+| PAG-072 | Baixo | Carregamento sequencial de ícones | P | não verificado (Médio/Baixo) |
+| PAG-073 | Baixo | Texto truncado sem título | P | não verificado (Médio/Baixo) |
+| PAG-074 | Baixo | Cards clicáveis sem ação | P | não verificado (Médio/Baixo) |
+| PAG-075 | Baixo | Experiências: refetch por idioma inexistente | P | não verificado (Médio/Baixo) |
+| PAG-076 | Baixo | Experiências: chamadas em série por repo | P | não verificado (Médio/Baixo) |
+| PAG-077 | Baixo | Experiências: espaço inferior excessivo | P | não verificado (Médio/Baixo) |
+| PAG-078 | Baixo | Modal: alvo de toque de 40px | P | não verificado (Médio/Baixo) |
+| PAG-079 | Baixo | Links externos sem aviso de nova aba | P | não verificado (Médio/Baixo) |
+| PAG-080 | Baixo | `/cv`: `lang` não validado e `useSearchParams` sem Suspense | P | não verificado (Médio/Baixo) |
+| PAG-081 | Baixo | Constelação: dourado sem legenda | P | não verificado (Médio/Baixo) |
+| PAG-082 | Baixo | Solar: legenda com emoji de planeta | P | não verificado (Médio/Baixo) |
+| PAG-083 | Baixo | Solar: ícone com caminho diferente | P | não verificado (Médio/Baixo) |
+| PAG-084 | Baixo | Órfão: geometria recriada a cada render | P | não verificado (Médio/Baixo) |
+| PAG-085 | Baixo | Pulso de hover de mesmo nome do grupo | P | não verificado (Médio/Baixo) |
+| PAG-086 | Baixo | Projetos: índice do modal com id possivelmente indefinido | P | não verificado (Médio/Baixo) |
+| PAG-087 | Baixo | Constelação: texto do tooltip com cor baixa (limite) | P | não verificado (Médio/Baixo) |
+| PAG-088 | Baixo | Tecnologias: tradução zh da citação | P | não verificado (Médio/Baixo) |
+| PAG-090 | Baixo | API: DDL a cada POST e `catch` vazio | P | não verificado (Médio/Baixo) |
+| PAG-091 | Baixo | API: remetente de teste | P | não verificado (Médio/Baixo) |
+| PAG-093 | Baixo | Contatos: número do WhatsApp troca após carregar | P | não verificado (Médio/Baixo) |
 
 ## HOME — Home v2.2 e componentes compartilhados
 
@@ -736,4 +736,4 @@
 | CV-019 | Baixo | Consistência de rótulos | "Disponibilidade para mudar" em `templates/functional.tsx:78` e `minimal.tsx:70`; "...de residência" em `chronological.tsx:76`, `preview/chronological.tsx:52`, `preview/combination.tsx:51`, `preview/functional.tsx:55`, `preview/minimal.tsx:47` | Mesmo campo com dois rótulos | Consistência (N4) | Rótulo muda conforme o template | Um único `t` compartilhado | P |
 | CV-020 | Baixo | Consistência prévia x PDF (rótulo) | `preview/combination.tsx:43` ("Habilidades Principais") x `templates/combination.tsx:70` ("Habilidades"); `preview/minimal.tsx:41` ("Experiência") x `templates/minimal.tsx:64` ("Experiência Profissional") | Título de seção diferente entre prévia e PDF | Consistência (N4) | Prévia promete um título que o PDF não usa | Unificar o `t` (ver CV-016) | P |
 | CV-021 | Baixo | Código morto | `forcePageBreak: "no"` em `chronological.tsx:5`, `combination.tsx:5`, `creative.tsx:7`, `functional.tsx:6`, `minimal.tsx:5` (chave não usada pelo react-pdf: a verificar); `t.complementaryCourses` não usado (`chronological.tsx:69`, `combination.tsx:69`, `functional.tsx:75`) | Chaves e rótulos sem uso | Manutenção | Ruído; falsa sensação de controle de quebra | Remover | P |
-| CV-022 | Baixo | Formato de telefone | `templates/chronological.tsx:89` (`tel:${data.phone}`); mesmo padrão em todos os templates | `tel:+55 41 99804-6755` contém espaços; o formato correto do esquema `tel:` não tem espaços | Interoperabilidade de link | Link `tel:` com `cleanPhone`, mantendo o `+` | P |
+| CV-022 | Baixo | Formato de telefone | `templates/chronological.tsx:89` (`tel:${data.phone}`); mesmo padrão em todos os templates | `tel:+55 41 9XXXX-XXXX` contém espaços; o formato correto do esquema `tel:` não tem espaços | Interoperabilidade de link | Link `tel:` com `cleanPhone`, mantendo o `+` | P |
